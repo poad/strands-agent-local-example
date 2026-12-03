@@ -33,13 +33,13 @@
     "@opentelemetry/sdk-trace-base": "^2.12.1",
     "@opentelemetry/sdk-trace-node": "^2.12.1",
     "@strands-agents/sdk": "^1.26.0",
-    "hono": "^4.13.21",
+    "hono": "^4.13.22",
     "uuid": "^14.0.3",
     "ws": "^8.23.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "26.6.7",
+    "@types/node": "26.6.11",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
     "rimraf": "^6.1.4",
