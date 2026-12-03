@@ -21,8 +21,9 @@ blockExoticSubdeps: true
 
 minimumReleaseAge: 10080 # 7 days in minutes
 minimumReleaseAgeExclude:
-  - pnpm@12.25.1
+  - pnpm@12.26.0
   - cross-spawn@7.1.0
+  - node@26.14.0
 
 overrides:
   chokidar: '>=5'
