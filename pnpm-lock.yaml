@@ -200,8 +200,8 @@ importers:
   agent:
     dependencies:
       '@aws-lambda-powertools/logger':
-        specifier: ^2.37.0
-        version: 2.37.0
+        specifier: ^2.38.0
+        version: 2.38.0
       '@dotenvx/dotenvx':
         specifier: ^2.38.2
         version: 2.38.2
@@ -248,8 +248,8 @@ importers:
         specifier: ^2.12.2
         version: 2.12.2(@opentelemetry/api@1.10.0)
       '@strands-agents/sdk':
-        specifier: ^1.29.0
-        version: 1.29.0(@modelcontextprotocol/client@2.6.0)(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-metrics-otlp-http@0.303.0(@opentelemetry/api@1.10.0))(@opentelemetry/exporter-trace-otlp-http@0.303.0(@opentelemetry/api@1.10.0))(@opentelemetry/resources@3.2.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-metrics@3.2.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.2(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-node@2.12.2(@opentelemetry/api@1.10.0))(@smithy/types@4.21.0)(zod@4.6.7)
+        specifier: ^1.30.0
+        version: 1.30.0(@modelcontextprotocol/client@2.6.0)(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-metrics-otlp-http@0.303.0(@opentelemetry/api@1.10.0))(@opentelemetry/exporter-trace-otlp-http@0.303.0(@opentelemetry/api@1.10.0))(@opentelemetry/resources@3.2.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-metrics@3.2.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.2(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-node@2.12.2(@opentelemetry/api@1.10.0))(@smithy/types@4.21.0)(zod@4.6.7)
       hono:
         specifier: ^5.0.5
         version: 5.0.5
@@ -433,13 +433,13 @@ packages:
   '@aws-crypto/util@5.2.0':
     resolution: {integrity: sha512-4RkU9EsI6ZpBve5fseQlGNUWKMa1RLPQ1dnjnQoe07ldfIzcsGb5hC5W0Dm7u423KWzawlrpbjXBrXCEv9zazQ==}
 
-  '@aws-lambda-powertools/commons@2.37.0':
-    resolution: {integrity: sha512-YT+yg8u8EMU5szM0howYP7j3r/fIzDjuf8A8NWu8IK3rCHin+7q4A2b1vqkKQJRnQHFm6deSYVtf403eCIEFDg==}
+  '@aws-lambda-powertools/commons@2.38.0':
+    resolution: {integrity: sha512-3791xNU7NAafDoxuYtUDAcGt2U1LrFKOu7HrsRm3maEcigtE5ER96G6Iwp2yoWrP5JbZ4hKcOFpkAtcU/3ugqw==}
 
-  '@aws-lambda-powertools/logger@2.37.0':
-    resolution: {integrity: sha512-1Z+1AhvBlW5qIDcCwv4YjWXe/vRWge+ARxpawqgRdTbsyST4eClR8EridibjV/yC38VtsEMnZkZLuYkf8JD5/w==}
+  '@aws-lambda-powertools/logger@2.38.0':
+    resolution: {integrity: sha512-w8zt56XW1ZaldbHvP/gNW1cykAMVAXWPh4fbCjpe/9CA+BH7t5Ac5FCo+oO+HUiKQaGRFkCL+12ilVQPdjrOBg==}
     peerDependencies:
-      '@aws-lambda-powertools/jmespath': 2.37.0
+      '@aws-lambda-powertools/jmespath': 2.38.0
       '@middy/core': 4.x || 5.x || 6.x || 7.x
     peerDependenciesMeta:
       '@aws-lambda-powertools/jmespath':
@@ -447,20 +447,20 @@ packages:
       '@middy/core':
         optional: true
 
-  '@aws-sdk/client-bedrock-runtime@3.1196.0':
-    resolution: {integrity: sha512-n+kE0V3OcAlP0YosZlCpKHccp/kMvJATlV+Qz6MZM5AWGAsKQ8en3S6FjQn4C1qaRZW4leMoaTuPghTgZmjyYg==}
+  '@aws-sdk/client-bedrock-runtime@3.1197.0':
+    resolution: {integrity: sha512-oJVSrx8UVuGHpggJtPpHGlsi8MUaPUWnS2dE9z04H1VWf+VzAduUwyN7nI1hP/FQImFikUp3o2ZV1wyxttBHKg==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-firehose@3.1196.0':
-    resolution: {integrity: sha512-oUAdXxSiTMeSeBITXqx+aYZtpkNH9JJ50F2JYAMiWGwCTy3TvA/XMRV3vtU/pV6H/GJ2DUO6/HTuav0IzYyWhA==}
+  '@aws-sdk/client-firehose@3.1197.0':
+    resolution: {integrity: sha512-JwIpbmyrXTDp/zQfHkRskW/a3vXpvXQ641dyYf0pRSFCARAwOTa+SRH1Qi61HRgK/CLsKMCFDbyaLihkOp7I5g==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-kinesis@3.1196.0':
-    resolution: {integrity: sha512-GdmYKyUkMU2jI/yaYoFU+9zgH0PgQ7d2ZRQQWB5mkKnIbIfDeb02STqiwFPVMAht146S6O56wdU+ZAVHxZ5iGQ==}
+  '@aws-sdk/client-kinesis@3.1197.0':
+    resolution: {integrity: sha512-UfE+XWsmx6Fuveiygie1xjRF8uzl3GdN6lgso4aDBfElG2wwhnXVc9R1qrcmHQJYInrW8Qix0Y6eUdMvwejfxg==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-personalize-events@3.1196.0':
-    resolution: {integrity: sha512-dnYYLbuVH2GwWfHX0f2ViSJWLMuBYwhh0YXG6Pk/vFMF9bAv6+lBN+WjOzSkD2A01fxTUm2NLMz+O5lFy2fyCA==}
+  '@aws-sdk/client-personalize-events@3.1197.0':
+    resolution: {integrity: sha512-XFCh210JSGI3zY5NZe5d/EWch2Lo4hIDySO3p6D0U9qP8ERKaDaevJyy3NJML24u+W9tTRqyusqzFe8FMQOktQ==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/core@3.982.2':
@@ -519,8 +519,8 @@ packages:
     resolution: {integrity: sha512-Qsy2NibCVCoacZk3thQzWJ9OIsec64cCRhH+6vO/ugqty71Km/w+vnqX4dcJzj6ExaTmE4C1t6qei8Xg6I0W7w==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/token-providers@3.1196.0':
-    resolution: {integrity: sha512-Bywq3pfLSua+iSWROLZ4Xc4ZoMyNAg5xmWrjhRU/M3FG9/MQCys8+p11u8yd0r2GL6w0uysTTvSjBrbpfsOtVg==}
+  '@aws-sdk/token-providers@3.1197.0':
+    resolution: {integrity: sha512-EpY4tCwWVPuP5f+w25TsKDt6UvewB/1PBbhb3KJp2+euNXkbW6OvcpBvwZfO5KYJnp5nYX4yc7u6oMCg+LsoZA==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/types@3.975.2':
@@ -1820,8 +1820,8 @@ packages:
     resolution: {integrity: sha512-rUeT12bxFnplYDe815GXbq/oixEGHfRFFtcTF3YdDi/JaENIM6aSYYLJydG83UNzLXeRI5K8abYd/8Sp/QM0kA==}
     engines: {node: '>=16.0.0'}
 
-  '@strands-agents/sdk@1.29.0':
-    resolution: {integrity: sha512-eHwQ+8KekZ1grbT46DjXnDt0cMjaaY+8rkRIvJzkEuTWKYK8bLBOCtaebx6IoWrHjvMeO+P1qIxeoJuxe+G/Nw==}
+  '@strands-agents/sdk@1.30.0':
+    resolution: {integrity: sha512-BeoZCrKMCTGJ1W8Zc9KNKEG74ZtE8aV1rfKm8a9MZ7ElIZvbRGVhzO3kAbdy8GWCE9tv3EyOWgC2UK2u9oWHNg==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@a2a-js/sdk': ^0.3.10
@@ -3171,8 +3171,8 @@ packages:
   unist-util-visit@5.2.0:
     resolution: {integrity: sha512-fpsYs/VVoZxfGY9/j3FQpZmN8wdLJaV1Pt38AaJNZu9uKIHcFU3halCdBveEq1HGKO1OEfJY65w1zvoFV1b3qQ==}
 
-  update-browserslist-db@1.4.0:
-    resolution: {integrity: sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDcZ2t44tFZ0vIQVYWzBhWR3mkixuUj/A7+vY4V9+ApOZ2YYLwdgq46w==}
+  update-browserslist-db@1.4.1:
+    resolution: {integrity: sha512-6wmRjs6dnDMdO/Lez70VsBVHFnnKnhH2klppmVds65i3Pf4U93jaxLp789FgG0lJcAdED7bvxPSK5HFDvbMlzQ==}
     hasBin: true
     peerDependencies:
       browserslist: '>= 4.21.0'
@@ -3364,9 +3364,9 @@ snapshots:
   '@aws-amplify/analytics@7.2.0(@aws-amplify/core@6.19.3)':
     dependencies:
       '@aws-amplify/core': 6.19.3
-      '@aws-sdk/client-firehose': 3.1196.0
-      '@aws-sdk/client-kinesis': 3.1196.0
-      '@aws-sdk/client-personalize-events': 3.1196.0
+      '@aws-sdk/client-firehose': 3.1197.0
+      '@aws-sdk/client-kinesis': 3.1197.0
+      '@aws-sdk/client-personalize-events': 3.1197.0
       '@smithy/util-utf8': 2.0.0
       tslib: 2.9.1
 
@@ -3511,22 +3511,22 @@ snapshots:
       '@smithy/util-utf8': 2.3.0
       tslib: 2.9.1
 
-  '@aws-lambda-powertools/commons@2.37.0':
+  '@aws-lambda-powertools/commons@2.38.0':
     dependencies:
       '@aws/lambda-invoke-store': 0.3.0
 
-  '@aws-lambda-powertools/logger@2.37.0':
+  '@aws-lambda-powertools/logger@2.38.0':
     dependencies:
-      '@aws-lambda-powertools/commons': 2.37.0
+      '@aws-lambda-powertools/commons': 2.38.0
 
-  '@aws-sdk/client-bedrock-runtime@3.1196.0':
+  '@aws-sdk/client-bedrock-runtime@3.1197.0':
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/credential-provider-node': 3.973.2
       '@aws-sdk/eventstream-handler-node': 3.972.46
       '@aws-sdk/middleware-eventstream': 3.972.42
       '@aws-sdk/middleware-websocket': 3.972.73
-      '@aws-sdk/token-providers': 3.1196.0
+      '@aws-sdk/token-providers': 3.1197.0
       '@aws-sdk/types': 3.975.2
       '@smithy/core': 3.43.3
       '@smithy/fetch-http-handler': 5.8.1
@@ -3534,7 +3534,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-firehose@3.1196.0':
+  '@aws-sdk/client-firehose@3.1197.0':
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/credential-provider-node': 3.973.2
@@ -3545,7 +3545,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-kinesis@3.1196.0':
+  '@aws-sdk/client-kinesis@3.1197.0':
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/credential-provider-node': 3.973.2
@@ -3556,7 +3556,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-personalize-events@3.1196.0':
+  '@aws-sdk/client-personalize-events@3.1197.0':
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/credential-provider-node': 3.973.2
@@ -3648,7 +3648,7 @@ snapshots:
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/nested-clients': 3.998.10
-      '@aws-sdk/token-providers': 3.1196.0
+      '@aws-sdk/token-providers': 3.1197.0
       '@aws-sdk/types': 3.975.2
       '@smithy/core': 3.43.3
       '@smithy/types': 4.21.0
@@ -3705,7 +3705,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/token-providers@3.1196.0':
+  '@aws-sdk/token-providers@3.1197.0':
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/nested-clients': 3.998.10
@@ -4805,9 +4805,9 @@ snapshots:
       '@smithy/util-buffer-from': 3.0.0
       tslib: 2.9.1
 
-  '@strands-agents/sdk@1.29.0(@modelcontextprotocol/client@2.6.0)(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-metrics-otlp-http@0.303.0(@opentelemetry/api@1.10.0))(@opentelemetry/exporter-trace-otlp-http@0.303.0(@opentelemetry/api@1.10.0))(@opentelemetry/resources@3.2.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-metrics@3.2.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.2(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-node@2.12.2(@opentelemetry/api@1.10.0))(@smithy/types@4.21.0)(zod@4.6.7)':
+  '@strands-agents/sdk@1.30.0(@modelcontextprotocol/client@2.6.0)(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-metrics-otlp-http@0.303.0(@opentelemetry/api@1.10.0))(@opentelemetry/exporter-trace-otlp-http@0.303.0(@opentelemetry/api@1.10.0))(@opentelemetry/resources@3.2.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-metrics@3.2.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-base@2.12.2(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace-node@2.12.2(@opentelemetry/api@1.10.0))(@smithy/types@4.21.0)(zod@4.6.7)':
     dependencies:
-      '@aws-sdk/client-bedrock-runtime': 3.1196.0
+      '@aws-sdk/client-bedrock-runtime': 3.1197.0
       '@aws-sdk/credential-provider-node': 3.973.2
       '@modelcontextprotocol/client': 2.6.0
       '@modelcontextprotocol/ext-tasks': 0.2.3(@modelcontextprotocol/client@2.6.0)
@@ -5006,7 +5006,7 @@ snapshots:
       caniuse-lite: 1.0.30001835
       electron-to-chromium: 1.5.514
       node-releases: 2.0.70
-      update-browserslist-db: 1.4.0(browserslist@4.30.0)
+      update-browserslist-db: 1.4.1(browserslist@4.30.0)
 
   buffer@4.9.2:
     dependencies:
@@ -6165,7 +6165,7 @@ snapshots:
       unist-util-is: 6.0.1
       unist-util-visit-parents: 6.1.0
 
-  update-browserslist-db@1.4.0(browserslist@4.30.0):
+  update-browserslist-db@1.4.1(browserslist@4.30.0):
     dependencies:
       browserslist: 4.30.0
       escalade: 3.2.0
